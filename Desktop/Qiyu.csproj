@@ -1,0 +1,16 @@
+<Project Sdk="Godot.NET.Sdk/4.8.0">
+  <Import Project="../Version.props" />
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <RootNamespace>Qiyu</RootNamespace>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <Product>栖羽</Product>
+    <Description>栖羽 · 虚拟鹦鹉鸟舍</Description>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Core/Core.csproj" />
+  </ItemGroup>
+</Project>

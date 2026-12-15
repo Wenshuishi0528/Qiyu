@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../Version.props" />
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Deterministic>true</Deterministic>
+    <RootNamespace>Qiyu.Core</RootNamespace>
+    <AssemblyName>Qiyu.Core</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup><InternalsVisibleTo Include="Trials" /></ItemGroup>
+</Project>
